@@ -16,7 +16,7 @@ Mutex is used for pure locking. thread will keep on waiting for lock.
 
 sema_init(&sema, 1); ----> binary semaphore
 
-down(&sema); ----> thread will sleep here.(It keep on waiting for someone to do up(&sema)--> this call will never fial)
+down(&sema); ----> thread will sleep here if someone acqed.(It keep on waiting for someone to do up(&sema)--> this call will never fial)
 {
 process;
 }
